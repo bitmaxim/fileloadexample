@@ -1,0 +1,55 @@
+container:
+  type: HtmlTemplate
+  properties: {html: '@theme:standard-page.html'}
+  event_bindings: {}
+components:
+- type: ColumnPanel
+  properties: {col_widths: '{}'}
+  name: content_panel
+  layout_properties: {slot: default}
+  event_bindings: {}
+  components:
+  - type: Button
+    properties: {role: primary-color, align: center, tooltip: '', border: '', enabled: true,
+      foreground: '', visible: true, text: Click to download sample data, font_size: null,
+      font: '', spacing_above: small, icon_align: left, spacing_below: small, italic: false,
+      background: '', bold: false, underline: false, icon: ''}
+    name: button_1
+    layout_properties: {grid_position: 'LMHXQK,PTLUYR'}
+    event_bindings: {click: button_1_click}
+  - type: Spacer
+    properties: {height: 32}
+    name: spacer_1
+    layout_properties: {grid_position: 'PHBWBA,YXZKNL'}
+    event_bindings: {}
+  - type: FileLoader
+    properties:
+      role: primary-color
+      show_state: true
+      align: center
+      tooltip: ''
+      border: ''
+      enabled: true
+      files: []
+      foreground: ''
+      visible: true
+      text: Click to upload the data and store it as a table
+      font_size: null
+      font: ''
+      spacing_above: small
+      icon_align: left
+      spacing_below: small
+      italic: false
+      file: null
+      background: ''
+      bold: false
+      underline: false
+      multiple: false
+      icon: fa:upload
+    name: file_loader_1
+    layout_properties: {grid_position: 'STEBXJ,TITQIM'}
+    event_bindings: {change: file_loader_1_change}
+- type: FlowPanel
+  properties: {}
+  name: navbar_links
+  layout_properties: {slot: nav-right}
