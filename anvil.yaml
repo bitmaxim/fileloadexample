@@ -7,8 +7,30 @@ services:
 package_name: fileloadexample
 allow_embedding: false
 name: Clone of file_load_example
-runtime_options: {version: 2, server_version: python2-sandbox, server_spec: null,
-  client_version: '2'}
+runtime_options: {version: 2, server_version: python3-full, server_spec: null, client_version: '3'}
 metadata: {}
 startup_form: Form1
+db_schema:
+  beatles:
+    title: beatles
+    client: none
+    server: full
+    columns:
+    - name: name
+      admin_ui: {width: 200}
+      type: string
+    - name: instrument
+      admin_ui: {width: 200}
+      type: string
+  some_data:
+    title: some_data
+    client: none
+    server: full
+    columns:
+    - name: data_file
+      admin_ui: {width: 200}
+      type: media
+    - name: name
+      admin_ui: {width: 200}
+      type: string
 renamed: true
