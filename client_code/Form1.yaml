@@ -1,55 +1,52 @@
-container:
-  type: HtmlTemplate
-  properties: {html: '@theme:standard-page.html'}
-  event_bindings: {}
 components:
-- type: ColumnPanel
-  properties: {col_widths: '{}'}
-  name: content_panel
-  layout_properties: {slot: default}
-  event_bindings: {}
-  components:
-  - type: Button
-    properties: {role: primary-color, align: center, tooltip: '', border: '', enabled: true,
-      foreground: '', visible: true, text: Click to download sample data, font_size: null,
-      font: '', spacing_above: small, icon_align: left, spacing_below: small, italic: false,
-      background: '', bold: false, underline: false, icon: ''}
-    name: button_1
+- components:
+  - event_bindings: {click: button_1_click}
     layout_properties: {grid_position: 'LMHXQK,PTLUYR'}
-    event_bindings: {click: button_1_click}
-  - type: Spacer
-    properties: {height: 32}
-    name: spacer_1
+    name: button_1
+    properties: {align: center, background: '', bold: false, border: '', enabled: true, font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: primary-color, spacing_above: small, spacing_below: small, text: Click to download sample data, tooltip: '', underline: false, visible: true}
+    type: Button
+  - event_bindings: {}
     layout_properties: {grid_position: 'PHBWBA,YXZKNL'}
-    event_bindings: {}
-  - type: FileLoader
+    name: spacer_1
+    properties: {height: 32}
+    type: Spacer
+  - event_bindings: {change: file_loader_1_change}
+    layout_properties: {grid_position: 'STEBXJ,TITQIM'}
+    name: file_loader_1
     properties:
-      role: primary-color
-      show_state: true
       align: center
-      tooltip: ''
-      border: ''
-      enabled: true
-      files: []
-      foreground: ''
-      visible: true
-      text: Click to upload the data and store it as a table
-      font_size: null
-      font: ''
-      spacing_above: small
-      icon_align: left
-      spacing_below: small
-      italic: false
-      file: null
       background: ''
       bold: false
-      underline: false
-      multiple: false
+      border: ''
+      enabled: true
+      file: null
+      files: []
+      font: ''
+      font_size: null
+      foreground: ''
       icon: fa:upload
-    name: file_loader_1
-    layout_properties: {grid_position: 'STEBXJ,TITQIM'}
-    event_bindings: {change: file_loader_1_change}
-- type: FlowPanel
-  properties: {}
+      icon_align: left
+      italic: false
+      multiple: false
+      role: primary-color
+      show_state: true
+      spacing_above: small
+      spacing_below: small
+      text: Click to upload the data and store it as a table
+      tooltip: ''
+      underline: false
+      visible: true
+    type: FileLoader
+  event_bindings: {}
+  layout_properties: {slot: default}
+  name: content_panel
+  properties: {col_widths: '{}'}
+  type: ColumnPanel
+- layout_properties: {slot: nav-right}
   name: navbar_links
-  layout_properties: {slot: nav-right}
+  properties: {}
+  type: FlowPanel
+container:
+  event_bindings: {}
+  properties: {html: '@theme:standard-page.html'}
+  type: HtmlTemplate

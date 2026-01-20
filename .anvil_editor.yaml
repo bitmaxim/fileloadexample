@@ -1,9 +1,10 @@
 unique_ids:
-  forms:
-    Form1: CAXIR3QZLXTWTNVPXGDDCUDMWESUNJFB
-  modules: {}
-  server_modules:
-    ServerModule1: RSWBQ5PFW2V5JAV3D5QPT3HOJXQ5ANBD
   assets:
     standard-page.html: TZRNFIC6C436LLLI7KYDF4HDZHIUW6MW
     theme.css: V45IUM4T4KJ44UGEU6RJNSPKHBZNZC6B
+  forms:
+    Form1: CAXIR3QZLXTWTNVPXGDDCUDMWESUNJFB
+  modules: {}
+  scripts: {}
+  server_modules:
+    ServerModule1: RSWBQ5PFW2V5JAV3D5QPT3HOJXQ5ANBD
